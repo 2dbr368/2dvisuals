@@ -48,11 +48,6 @@ nav a:hover{color:var(--ink)}
 .hero p{max-width:46ch;color:var(--mute);margin:22px 0 28px;font-size:19px}
 .btn{display:inline-block;background:var(--acc);color:var(--bg);font-weight:500;padding:14px 22px;border-radius:999px;text-decoration:none}
 .btn.alt{background:none;border:2px solid var(--ink);color:var(--ink);margin-left:8px}
-.sheet{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:48px;padding:12px;background:#000;border-radius:6px}
-.sheet a{aspect-ratio:3/2;display:flex;align-items:flex-end;padding:10px;font:600 14px Syne,sans-serif;color:#000;text-decoration:none;margin:0;border-radius:3px}
-.sheet a:nth-child(1){background:#fff}
-.sheet a:nth-child(2){background:#c9c9c9}
-.sheet a:nth-child(3){background:#6b6b6b;color:#fff}
 section{padding:60px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(28px,5vw,44px);margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
@@ -77,16 +72,9 @@ h2{font-size:clamp(28px,5vw,44px);margin-bottom:28px}
 .hero h1,.hero p,.hero .btn{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .hero p{animation-delay:.12s}
 .hero .btn{animation-delay:.24s}
-.sheet a{animation:rise .7s cubic-bezier(.2,.7,.2,1) both;transition:transform .25s}
-.sheet a:nth-child(1){animation-delay:.35s}
-.sheet a:nth-child(2){animation-delay:.45s}
-.sheet a:nth-child(3){animation-delay:.55s}
-.sheet a:hover{transform:translateY(-6px)}
 .btn{transition:transform .2s,box-shadow .2s,filter .2s;-webkit-tap-highlight-color:transparent}
 .btn:hover{transform:translateY(-3px)}
 .btn:active{transform:scale(.94);box-shadow:0 0 0 6px color-mix(in srgb,var(--ink) 18%,transparent);transition-duration:.08s}
-.sheet a{-webkit-tap-highlight-color:transparent}
-.sheet a:active{transform:scale(.93);filter:brightness(.85);transition-duration:.08s}
 nav a{transition:color .2s,transform .2s;display:inline-block;-webkit-tap-highlight-color:transparent}
 nav a:active{transform:scale(.9);color:var(--ink)}
 .logo{-webkit-tap-highlight-color:transparent}
@@ -113,7 +101,7 @@ nav a:active{transform:scale(.9);color:var(--ink)}
 @media (max-width:700px){.me{grid-template-columns:1fr;gap:34px}.me-pic{max-width:340px}}
 .contact{display:flex;gap:12px;flex-wrap:wrap}
 footer{padding:30px 0;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
-@media (max-width:560px){.sheet a{font-size:12px;padding:8px}nav a{margin-left:12px}.btn.alt{margin:10px 0 0}}
+@media (max-width:560px){nav a{margin-left:12px}.btn.alt{margin:10px 0 0}}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);margin:0 -22px;padding:14px 22px;border-bottom:1px solid transparent;transition:border-color .3s,padding .3s}
 header.stuck{border-bottom-color:var(--line);padding:10px 22px}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -227,7 +215,6 @@ header nav{white-space:nowrap}
 <h1>Vos images, bien faites.</h1>
 <p>Photographie, vidéo et graphisme pour les marques, les événements et les particuliers au Burkina Faso.</p>
 <a class="btn" href="#contact">Demander un devis</a><a class="btn alt" href="#travaux">Voir les travaux</a>
-<nav class="sheet" aria-label="Aller aux travaux"><a href="#photo">Photo →</a><a href="#video">Vidéo →</a><a href="#graphisme">Graphisme →</a></nav>
 </div>
 
 <section id="presentation">
