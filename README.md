@@ -9,5 +9,6 @@ Adresse du site : https://2dbr368.github.io/2dvisuals/
 - `media/graphisme/` : les visuels de la galerie Graphisme
 - `media/video/` : les vidéos de la galerie Vidéo
 - `media/presentation.mp4` : la vidéo de présentation
+- `media/apercu-whatsapp.jpg` : l'image affichée quand le lien du site est partagé (WhatsApp, Facebook)
 
 Contact : WhatsApp +226 67 32 94 72
